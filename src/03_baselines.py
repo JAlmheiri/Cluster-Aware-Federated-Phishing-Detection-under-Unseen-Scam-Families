@@ -244,7 +244,7 @@ ours = pd.DataFrame([
     {"source": "Ours", "model": "MLP head (centralized)", **paper_metrics(yb, predict(mlp80, Xb))},
 ])
 
-paper = pd.DataFrame([   # Thapa et al. 2023; verify each value against the paper before quoting
+paper = pd.DataFrame([ 
     {"source": "Thapa", "model": "THEMIS (centralized)", "accuracy": 0.99301, "FPR": None,   "FNR": 0.0105},
     {"source": "Thapa", "model": "BERT (centralized)",   "accuracy": 0.96183, "FPR": 0.0091, "FNR": 0.0576},
     {"source": "Thapa", "model": "BERT (FL, 2 clients)", "accuracy": 0.95559, "FPR": 0.0170, "FNR": 0.0719},
