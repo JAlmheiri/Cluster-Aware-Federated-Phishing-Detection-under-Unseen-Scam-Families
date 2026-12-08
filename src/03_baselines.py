@@ -185,7 +185,7 @@ def evaluate(method, p_val, y_val, p_test, y_test, fold="none", seed=None):
     row.update({f"{k}@0.5": v for k, v in scores_at(y_test, p_test, 0.5).items()})   # paper-style cutoff
     return row
 
-p_val_lr  = lr_model.predict_proba(X_val)[:, 1]
+p_val_lr  = lr_model.predict_proba(X_val)[:, 1] #lr = logistic regression btww here
 p_val_mlp = predict(mlp, X_val)
 
 b0 = pd.DataFrame([
