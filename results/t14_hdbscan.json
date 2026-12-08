@@ -1,0 +1,6 @@
+{
+  "hdbscan_clusters": 14,
+  "noise_fraction": 0.12726313939180875,
+  "ari_vs_kmeans": 0.8169082925327444,
+  "min_cluster_size": 56
+}
