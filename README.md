@@ -17,7 +17,7 @@ Group 5, Data Mining course project.
     data/          
     embeddings/     
     families/       family assignments
-    predictions/ 
+    folds/
 
 ## Data
 `data/emails.parquet` holds the cleaned email table (text, label, source, family, split), 35,874 emails. URLs and email addresses are masked as [URL] and [EMAIL].
