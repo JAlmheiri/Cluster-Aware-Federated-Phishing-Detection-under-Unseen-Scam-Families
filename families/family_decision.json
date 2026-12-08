@@ -1,0 +1,96 @@
+{
+  "definition": "clusters",
+  "K": 6,
+  "seed": 123,
+  "text_md5": "82608b7e0d9cc7fe428b29363814f14f",
+  "centroid_names": [
+    "fam_0",
+    "fam_1",
+    "fam_2",
+    "fam_3",
+    "fam_4",
+    "fam_5"
+  ],
+  "family_names": {
+    "fam_0": "eBay",
+    "fam_1": "Bank verification / document lures",
+    "fam_2": "Online banking",
+    "fam_3": "419 advance-fee",
+    "fam_4": "PayPal",
+    "fam_5": "Webmail / mailbox"
+  },
+  "family_terms": {
+    "fam_0": [
+      "ebay",
+      "item",
+      "ebay member",
+      "ebay account",
+      "member",
+      "policy",
+      "question",
+      "learn",
+      "respond",
+      "ebay sent"
+    ],
+    "fam_1": [
+      "corporate",
+      "form",
+      "customer service",
+      "customer",
+      "client",
+      "confirmation",
+      "regions",
+      "business corporate",
+      "procedure",
+      "national city"
+    ],
+    "fam_2": [
+      "online",
+      "online banking",
+      "banking",
+      "account",
+      "chase",
+      "customer",
+      "information",
+      "security",
+      "credit",
+      "update"
+    ],
+    "fam_3": [
+      "money",
+      "mr",
+      "million",
+      "dollars",
+      "country",
+      "fund",
+      "late",
+      "sum",
+      "kin",
+      "died"
+    ],
+    "fam_4": [
+      "paypal",
+      "paypal account",
+      "account",
+      "limited",
+      "protect",
+      "account access",
+      "access",
+      "records",
+      "log",
+      "information"
+    ],
+    "fam_5": [
+      "password",
+      "mailbox",
+      "messages",
+      "server",
+      "incoming",
+      "pending",
+      "emails",
+      "webmail",
+      "expire",
+      "upgrade"
+    ]
+  }
+}
