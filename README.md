@@ -32,10 +32,15 @@ Group 5, Data Mining course project.
 | PhishFuzzer | Phish | – | – | – | – | 6,487 | 6,487 |
 | **Total** | | 15,287 | 2,104 | 4,290 | 1,225 | 12,968 | 35,874 |
 
-## Results
+## References
 
-The result tables are in `results/` and the full discussion is in the report.
+1. C. Thapa, J. W. Tang, A. Abuadbba, Y. Gao, S. Camtepe, S. Nepal, M. Almashor and Y. Zheng, "Evaluation of Federated Learning in Phishing Email Detection," *Sensors*, vol. 23, no. 9, p. 4346, 2023. https://doi.org/10.3390/s23094346
 
-## Reference
+**Data**
 
--  Thapa et al., "Evaluation of Federated Learning in Phishing Email Detection," Sensors, 2023.
+2. B. Klimt and Y. Yang, "The Enron Corpus: A New Dataset for Email Classification Research," *ECML*, 2004.
+3. The Apache SpamAssassin Project, "SpamAssassin Public Corpus," 2003. https://spamassassin.apache.org/old/publiccorpus/
+4. J. Nazario, "The Online Phishing Corpus," 2004–2025. https://monkey.org/~jose/phishing/
+5. D. Radev, "CLAIR Collection of Fraud Email," ACL Data and Code Repository, ADCR2008T001, 2008.
+6. A. I. Champa, M. F. Rabbi and M. F. Zibran, "Curated Datasets and Feature Analysis for Phishing Email Detection with Machine Learning," *IEEE ICMI*, 2024. https://doi.org/10.1109/ICMI60790.2024.10585821
+7. R. Toth, T. Bisztray and N. Gruschka, "The Phish, the Spam, and the Valid: Generating Feature-Rich Emails for Benchmarking LLMs," arXiv:2511.21448, 2026.
