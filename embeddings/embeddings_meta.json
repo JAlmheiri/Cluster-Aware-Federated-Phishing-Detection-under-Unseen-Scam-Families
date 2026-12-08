@@ -1,0 +1,8 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "n_rows": 35874,
+  "dim": 384,
+  "max_seq_length": 256,
+  "normalized": true,
+  "text_md5": "82608b7e0d9cc7fe428b29363814f14f"
+}
