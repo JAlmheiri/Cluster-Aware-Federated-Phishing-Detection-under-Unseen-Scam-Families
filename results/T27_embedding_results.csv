@@ -1,0 +1,8 @@
+test,value,seed
+AI phishing: share of 10 neighbours that are AI,0.926,123
+human phishing: share of 10 neighbours that are human,0.793,123
+tau (95th pct of val phishing distance),0.597,123
+human test phishing above tau,0.059,123
+AI phishing above tau,0.06,123
+similarity AI rewrite - own original,0.591,123
+similarity AI rewrite - other original,0.336,123

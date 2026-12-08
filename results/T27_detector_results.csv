@@ -1,0 +1,9 @@
+method,test_set,n_phishing,n_legit,recall@1%,fpr@1%,recall@5%,fpr@5%,roc_auc,recall@1% se,fpr@1% se,recall@5% se,fpr@5% se,roc_auc se
+B0 MLP (centralized),human test,1547.0,2743.0,0.952,0.007,0.987,0.05,0.996,0.004,0.001,0.001,0.001,0.0
+B0 MLP (centralized),AI test,6487.0,6481.0,0.963,0.135,0.986,0.308,0.973,0.002,0.005,0.0,0.004,0.0
+B0 MLP (centralized),human originals of AI emails,1069.0,156.0,0.956,0.026,0.992,0.184,0.993,0.006,0.0,0.002,0.002,0.001
+B0 MLP (centralized),AI rewrites of those originals,5540.0,882.0,0.985,0.097,0.997,0.336,0.992,0.002,0.006,0.0,0.002,0.0
+LR on TF-IDF words,human test,1547.0,2743.0,0.993,0.016,0.997,0.064,0.999,,,,,
+LR on TF-IDF words,AI test,6487.0,6481.0,0.996,0.635,0.999,0.854,0.976,,,,,
+LR on TF-IDF words,human originals of AI emails,1069.0,156.0,0.998,0.032,0.999,0.109,1.0,,,,,
+LR on TF-IDF words,AI rewrites of those originals,5540.0,882.0,1.0,0.493,1.0,0.79,0.998,,,,,
