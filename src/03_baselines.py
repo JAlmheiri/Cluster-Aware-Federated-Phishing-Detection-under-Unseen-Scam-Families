@@ -245,7 +245,7 @@ ours = pd.DataFrame([
 ])
 
 paper = pd.DataFrame([ 
-    {"source": "Thapa", "model": "THEMIS (centralized)", "accuracy": 0.99301, "FPR": None,   "FNR": 0.0105},
+    {"source": "Thapa", "model": "THEMIS (centralized)", "accuracy": 0.99301, "FPR": 0.0035,   "FNR": 0.0105},
     {"source": "Thapa", "model": "BERT (centralized)",   "accuracy": 0.96183, "FPR": 0.0091, "FNR": 0.0576},
     {"source": "Thapa", "model": "BERT (FL, 2 clients)", "accuracy": 0.95559, "FPR": 0.0170, "FNR": 0.0719},
     {"source": "Thapa", "model": "BERT (FL, 5 clients)", "accuracy": 0.9611,  "FPR": 0.0091, "FNR": 0.0610},
@@ -254,20 +254,3 @@ paper = pd.DataFrame([
 table = pd.concat([ours, paper], ignore_index=True)
 print(table.round(4).to_string(index=False))
 table.to_csv(f"{ROOT}/results/t11_paper_comparison.csv", index=False)
-
-# t11: add THEMIS centralized FPR from fig. 4(d) of thapa et al.
-import pandas as pd
-path = f"{ROOT}/results/t11_paper_comparison.csv"
-t11 = pd.read_csv(path)
-print(t11)   # check the column names first
-
-name_col = t11.columns[0]   # change if the model name isn't the first column
-fpr_col = [c for c in t11.columns if c.lower() == 'fpr'][0]
-
-# the themis centralized row (not the FL ones)
-# t11: themis centralized fpr from fig. 4(d)
-mask = t11['model'] == 'THEMIS (centralized)'
-print(t11[mask])                    # should show row 2 only
-t11.loc[mask, 'FPR'] = 0.0035
-t11.to_csv(path, index=False)
-print(t11)
