@@ -1,0 +1,7 @@
+source,label,ai_original,ai_test,test,train,val
+419 fraud,1,8,0,630,2245,283
+Enron,0,0,0,1949,6823,967
+Nazario,1,1061,0,917,3444,460
+PhishFuzzer,0,0,6481,0,0,0
+PhishFuzzer,1,0,6487,0,0,0
+SpamAssassin,0,156,0,794,2775,394

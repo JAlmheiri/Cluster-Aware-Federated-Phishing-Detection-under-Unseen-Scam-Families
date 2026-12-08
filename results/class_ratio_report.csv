@@ -1,0 +1,6 @@
+split,legit (0),phishing (1),total,phishing share
+train,9598,5689,15287,0.372
+val,1361,743,2104,0.353
+test,2743,1547,4290,0.361
+ai_test,6481,6487,12968,0.5
+ai_original,156,1069,1225,0.873
