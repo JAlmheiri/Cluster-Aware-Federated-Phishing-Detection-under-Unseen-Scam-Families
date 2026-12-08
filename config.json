@@ -1,0 +1,21 @@
+{
+  "seed": 123,
+  "run_seeds": [123, 124, 125],
+  "n_clients": 8,
+  "alphas": [0.1, 0.5, 1.0, "iid"],
+  "rounds": 30,
+  "early_stop": "val_f1",
+  "local_epochs": 2,
+  "optimizer": "adam",
+  "lr": 0.001,
+  "batch_size": 64,
+  "hidden": 128,
+  "fedprox_mu": [0.01, 0.1, 1.0],
+  "k_range": [2, 10],
+  "split": [0.7, 0.1, 0.2],
+  "max_tokens": 256,
+  "embed_model": "all-MiniLM-L6-v2",
+  "class_weights": true,
+  "fpr_targets": [0.01, 0.05],
+  "tau_percentile": 95
+}

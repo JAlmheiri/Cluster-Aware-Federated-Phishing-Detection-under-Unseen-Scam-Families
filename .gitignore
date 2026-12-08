@@ -1,0 +1,9 @@
+data/*
+embeddings/*
+predictions/*
+!data/.gitkeep
+!embeddings/.gitkeep
+!predictions/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
