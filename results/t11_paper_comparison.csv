@@ -1,0 +1,7 @@
+source,model,accuracy,FPR,FNR
+Ours,LogReg (centralized),0.9716393820613328,0.0248084640642101,0.0344611528822055
+Ours,MLP head (centralized),0.9780954576896472,0.0218898212331265,0.0219298245614035
+Thapa,THEMIS (centralized),0.99301,0.0035,0.0105
+Thapa,BERT (centralized),0.96183,0.0091,0.0576
+Thapa,"BERT (FL, 2 clients)",0.95559,0.017,0.0719
+Thapa,"BERT (FL, 5 clients)",0.9611,0.0091,0.061
