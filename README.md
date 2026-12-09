@@ -2,14 +2,53 @@
 
 Group 5, Data Mining course project.
 
-**Team:** [names]
+**Team:** 
+Jawaher Almheiri
+U26104622@sharjah.ac.ae
+
+Lojain Al Kaddah
+U25200327@sharjah.ac.ae
+
+Maitha Alawadhi
+U25200153@sharjah.ac.ae
+
+Reena Sabouh
+U26104620@sharjah.ac.ae
 
 ## Abstract
 
-[Add from the report]
+Federated learning for phishing detection often fo-
+cuses on characterizing data in terms of client data distributions.
+In this work, we specifically investigate the performance of feder-
+ated phishing detectors when certain types of attacks are absent
+in the training data in any client. We implemented an existing fed-
+erated phishing detection approach using a smaller classifier on
+top of sentence embeddings. We also grouped the phishing emails
+into six scam families using k-means and showed that similar
+families could be found using k-FED without clients sharing their
+emails. Using leave-one-family-out evaluation, which removes
+each of the phishing scam families one at a time from the training
+and validation data and found that, at 1% false positive rate
+budget, the centralized detector’s recall went down from 95.2%
+on the remaining five families to 75.7% on the excluded family.
+For FedAvg, this reduction resulted in almost 20 percentage point
+drop in recall. Implementing client models specific to sub-sets of
+clients helped improve detection for certain families but resulted
+in worse performance in terms of overall unseen recall compared
+to FedProx. A novelty gate that we built on the scam families
+did not improve the detection of unseen families. We found that
+the number of models available to the aggregation server does
+not significantly affect recall in the random split but increases
+the estimated communication cost considerably. In case of AI
+generated emails, the detection performances were more skewed
+towards legitimate emails compared to phishing emails. Hence,
+it is important to evaluate federated phishing detectors under
+more realistic scenarios than just a random split.
 
 ## Repository structure
 
+    overleaf zip file
+    pptx presentation
     config.json     shared settings (seed 123, 8 clients, alphas, rounds, K range)
     src/            code for each phase (01 to 08)
     results/        result tables (CSV)
